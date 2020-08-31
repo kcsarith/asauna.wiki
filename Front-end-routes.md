@@ -2,10 +2,10 @@
 Takes us to the homepage of Asauna. If they are not logged in, the button will show "login", else, it will redirect to the default :workspaceId url.
 
 # /login
-Pops up a modal to project user log in.
+Pops up a modal to for user log in that also has an option to sign up.
 
 # /create-account
-Accessible when they are on the login screen and choose to sign up for a new account.
+Try Asauna for free.
 
 # /pricing
 Dummy pricing screen.
@@ -26,4 +26,4 @@ Allows creation of new projects, adding members and setting the description of t
 Shows the progress and status of this project. Add or update status on the project.
 
 # /:workspaceId/projects/progress/:progressId
-View the progress, or change if the owner of the project or admin.
+View the progress. If the owner of the progress or admin, can edit the status.
