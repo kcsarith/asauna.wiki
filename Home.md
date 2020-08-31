@@ -1,7 +1,7 @@
 Welcome to the asauna wiki!
-a. Schema
-b. Sample front end state
-c. Back end and front end routes
-d. MVPs/features with a timeline
-e. Wireframes (one for each webpage)
-f. Readme
+1. Schema
+2. Sample front end state
+3. Back end and front end routes
+4. MVPs/features with a timeline
+5. Wireframes (one for each webpage)
+6. Readme
