@@ -9,6 +9,6 @@
 3. Teams
 4. Profile for each user
 
-#Bonus:
+# Bonus:
 1. Calendar
 2. Comments on tasks
