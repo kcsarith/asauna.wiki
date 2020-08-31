@@ -1,15 +1,40 @@
 # /api/users
-1. GET grabs all users and returns first name, last name, organization, 
-2. POST 
-3. PUT ```
-4. DELETE
+1. GET fetches all users and returns their data.
+2. POST creates a new user.
 
-# Organizations
+## /api/users/:userId
+1. GET fetches data from user with the id params.
+2. PATCH updates that user
+3. DELETE
 
-# Comments
+# /api/organizations
+1. GET fetches all organizations and returns their data.
+2. POST creates a new organization.
 
-# Teams
+## /api/organizations/:organizationId
+1. GET fetches data from an organization with the params.
+2. PATCH updates that organization
+3. DELETE
 
-# Projects
+# /api/comments
+1. GET fetches all comments, replies and returns their data.
+2. POST creates a new comment.
+
+## /api/comments/:commentId
+1. GET fetches data from comment with the id params and it's replies.
+2. PATCH updates that comment
+3. DELETE
+
+## /api/comments/:commentId/reply
+1. POST adds reply to a comment.
+
+## /api/comments/:commentId/reply/replyId
+1. GET Gets the reply as well as its parent comment
+2. PATCH update that reply
+3. DELETE
+
+# /api/teams
+
+# /api/projects
 
 # Tasks
