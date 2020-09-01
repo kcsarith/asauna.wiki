@@ -22,9 +22,9 @@ Owners of the task may update or delete their tasks while everyone within the te
 
 # Projects (05Sep2020, 2 days)
 Tasks can be organized by being added to projects.
-* Anyone can create the Status of the project, which is like commenting on the project as a whole. The owner and admins are allowed to update or delete this.
 * Tasks can be moved into sections such as "To do", "In progress", "Done". The owner or admins of the project can add, change, or remove sections.
 * Should be able to sort the tasks.
+* BONUS: Progress
 * BONUS: Calendar
 
 # A Production README (07Sep2020)
