@@ -17,6 +17,7 @@ Asauna is built around tasks.
 * Priority
 * Followers
 * BONUS: Commenting
+
 Owners of the task may update or delete their tasks while everyone within the team or followers may view or comment on it. Tasks should also be sortable.
 
 # Projects (05Sep2020, 2 days)
